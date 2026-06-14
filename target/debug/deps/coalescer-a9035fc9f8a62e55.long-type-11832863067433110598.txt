@@ -1,0 +1,1 @@
+&mut Shared<Pin<Box<(dyn futures::Future<Output = Result<Message, LoadError>> + std::marker::Send + 'static)>>>
